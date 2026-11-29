@@ -1,0 +1,7 @@
+main.pagina-interna > :not(.pagina-conteudo):not(.pagina-navegacao):not(dialog){display:none!important}
+.pagina-interna > .pagina-conteudo{display:block;margin-inline:auto}
+.pagina-atalhos{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.25rem}
+.pagina-atalhos a{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .85rem;border:1px solid var(--line);border-radius:.6rem;background:var(--card);color:var(--acc);font-weight:700}
+.pagina-atalhos a:hover,.pagina-atalhos a:focus-visible{border-color:currentColor}
+.pagina-navegacao{max-width:78rem;margin:0 auto;padding:1rem 1.2rem 0}
+a.portal-tile{text-decoration:none}

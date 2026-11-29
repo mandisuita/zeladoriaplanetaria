@@ -1,0 +1,350 @@
+{
+  "Egretta thula": {
+    "file": "egretta-thula.webp",
+    "credit": "(c) Matt Muir, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/149863921"
+  },
+  "Sula leucogaster": {
+    "file": "sula-leucogaster.webp",
+    "credit": "(c) Henrik Kibak, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/154376374"
+  },
+  "Cathartes aura": {
+    "file": "cathartes-aura.webp",
+    "credit": "(c) Seig, some rights reserved (CC BY), uploaded by Seig",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/52277010"
+  },
+  "Coragyps atratus": {
+    "file": "coragyps-atratus.webp",
+    "credit": "(c) Cricket Raspet, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/194868533"
+  },
+  "Nannopterum brasilianum": {
+    "file": "nannopterum-brasilianum.webp",
+    "credit": "(c) Becca, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/350873960"
+  },
+  "Rupornis magnirostris": {
+    "file": "rupornis-magnirostris.webp",
+    "credit": "(c) Thomaz de Carvalho Callado, some rights reserved (CC BY), uploaded by Thomaz de Carvalho Callado",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/348989415"
+  },
+  "Fregata magnificens": {
+    "file": "fregata-magnificens.webp",
+    "credit": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/258500351"
+  },
+  "Caracara plancus": {
+    "file": "caracara-plancus.webp",
+    "credit": "(c) Juan Cruzado Cortés, some rights reserved (CC BY), uploaded by Juan Cruzado Cortés",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/344678876"
+  },
+  "Butorides striata": {
+    "file": "butorides-striata.webp",
+    "credit": "(c) Bill Levine, some rights reserved (CC BY), uploaded by Bill Levine",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/360776243"
+  },
+  "Vanellus chilensis": {
+    "file": "vanellus-chilensis.webp",
+    "credit": "(c) Francisco V. Bezerra Neto, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/263513739"
+  },
+  "Jacana jacana": {
+    "file": "jacana-jacana.webp",
+    "credit": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/67707624"
+  },
+  "Haematopus palliatus": {
+    "file": "haematopus-palliatus.webp",
+    "credit": "(c) MarvalPhotography19, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/206130514"
+  },
+  "Larus dominicanus": {
+    "file": "larus-dominicanus.webp",
+    "credit": "(c) Oleksii Vasyliuk, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/134769101"
+  },
+  "Rynchops niger": {
+    "file": "rynchops-niger.webp",
+    "credit": "(c) Bill Levine, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/105326545"
+  },
+  "Athene cunicularia": {
+    "file": "athene-cunicularia.webp",
+    "credit": "(c) Holger Braun, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/199747584"
+  },
+  "Butia catarinensis": {
+    "file": "butia-catarinensis.webp",
+    "credit": "(c) Fabrício Mil Homens Riella, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/261440930"
+  },
+  "Senecio crassiflorus": {
+    "file": "senecio-crassiflorus.webp",
+    "credit": "(c) Romi Galeota Lencina, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/187763018"
+  },
+  "Myrsine coriacea": {
+    "file": "myrsine-coriacea.webp",
+    "credit": "(c) Juan Carlos Caicedo Hernández, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/114720715"
+  },
+  "Ipomoea pes-caprae": {
+    "file": "ipomoea-pes-caprae.webp",
+    "credit": "(c) David George, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/78186698"
+  },
+  "Sporobolus virginicus": {
+    "file": "sporobolus-virginicus.webp",
+    "credit": "no rights reserved, uploaded by 葉子",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/photos/135062504"
+  },
+  "Canavalia rosea": {
+    "file": "canavalia-rosea.webp",
+    "credit": "(c) Cheng-Tao Lin, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/14133590"
+  },
+  "Schinus terebinthifolia": {
+    "file": "schinus-terebinthifolia.webp",
+    "credit": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/121173745"
+  },
+  "Mimosa bimucronata": {
+    "file": "mimosa-bimucronata.webp",
+    "credit": "no rights reserved, uploaded by Frank Thomas Sautter",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/photos/179263309"
+  },
+  "Gaylussacia brasiliensis": {
+    "file": "gaylussacia-brasiliensis.webp",
+    "credit": "(c) Giovanna Roque de Castro, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/319464147"
+  },
+  "Dodonaea viscosa": {
+    "file": "dodonaea-viscosa.webp",
+    "credit": "(c) Nicola van Berkel, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/19989625"
+  },
+  "Vriesea friburgensis": {
+    "file": "vriesea-friburgensis.webp",
+    "credit": "(c) Carlos Otávio Gussoni, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/141567348"
+  },
+  "Epidendrum fulgens": {
+    "file": "epidendrum-fulgens.webp",
+    "credit": "(c) Pedro Van Kan, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/237930150"
+  },
+  "Rumohra adiantiformis": {
+    "file": "rumohra-adiantiformis.webp",
+    "credit": "(c) Nicolás Lavandero, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/20326353"
+  },
+  "Liolaemus occipitalis": {
+    "file": "liolaemus-occipitalis.webp",
+    "credit": "(c) vinicius_s_domingues, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/117852760"
+  },
+  "Tropidurus imbituba": {
+    "file": "tropidurus-imbituba.webp",
+    "credit": "(c) Diego Dos Anjos Souza, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/195869269"
+  },
+  "Eubalaena australis": {
+    "file": "eubalaena-australis.webp",
+    "credit": "(c) Alan Bell, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/310422523"
+  },
+  "Spheniscus magellanicus": {
+    "file": "spheniscus-magellanicus.webp",
+    "credit": "(c) Agustina Medina, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/229745150"
+  },
+  "Arctocephalus australis": {
+    "file": "arctocephalus-australis.webp",
+    "credit": "(c) Jorge Herreros de Lartundo, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/110933779"
+  },
+  "Tursiops truncatus": {
+    "file": "tursiops-truncatus.webp",
+    "credit": "(c) Adam J. Searcy, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/7196368"
+  },
+  "Pontoporia blainvillei": {
+    "file": "pontoporia-blainvillei.webp",
+    "credit": "(c) Gabriel Martínez, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/262756145"
+  },
+  "Mirounga leonina": {
+    "file": "mirounga-leonina.webp",
+    "credit": "(c) Antoine Lamielle, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/photos/346639278"
+  },
+  "Otaria flavescens": {
+    "file": "otaria-flavescens.webp",
+    "credit": "(c) Jorge Herreros de Lartundo, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/72612249"
+  },
+  "Emerita brasiliensis": {
+    "file": "emerita-brasiliensis.webp",
+    "credit": "(c) Lucas Kaminski, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/104029268"
+  },
+  "Caretta caretta": {
+    "file": "caretta-caretta.webp",
+    "credit": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/108680443"
+  },
+  "Chelonia mydas": {
+    "file": "chelonia-mydas.webp",
+    "credit": "(c) Jared Shorma, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/203511811"
+  },
+  "Megaptera novaeangliae": {
+    "file": "megaptera-novaeangliae.webp",
+    "credit": "(c) Ken-ichi Ueda, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/2306249"
+  },
+  "Cavia aperea": {
+    "file": "cavia-aperea.webp",
+    "credit": "(c) Giovanna Roque de Castro, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/318963905"
+  },
+  "Hydrochoerus hydrochaeris": {
+    "file": "hydrochoerus-hydrochaeris.webp",
+    "credit": "(c) avocat, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/8066919"
+  },
+  "Caiman latirostris": {
+    "file": "caiman-latirostris.webp",
+    "credit": "(c) Pedro Henrique Maloso Ramos, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/76274254"
+  },
+  "Trachemys dorbigni": {
+    "file": "trachemys-dorbigni.webp",
+    "credit": "(c) RAP, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/40178359"
+  },
+  "Ocypode quadrata": {
+    "file": "ocypode-quadrata.webp",
+    "credit": "(c) Ray Fisher, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/88469836"
+  },
+  "Varronia curassavica": {
+    "file": "varronia-curassavica.webp",
+    "credit": "(c) Marcia  Stefani, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/photos/935404"
+  },
+  "Casuarina equisetifolia": {
+    "file": "casuarina-equisetifolia.webp",
+    "credit": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/271404461"
+  },
+  "Terminalia catappa": {
+    "file": "terminalia-catappa.webp",
+    "credit": "(c) Darren Obbard, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/262647030"
+  },
+  "Carpobrotus acinaciformis": {
+    "file": "carpobrotus-acinaciformis.webp",
+    "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/268315436"
+  },
+  "Carpobrotus edulis": {
+    "file": "carpobrotus-edulis.webp",
+    "credit": "(c) Henrik Kibak, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/149696878"
+  },
+  "Furcraea foetida": {
+    "file": "furcraea-foetida.webp",
+    "credit": "(c) Татьяна Максимова, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/149745322"
+  },
+  "Acacia longifolia": {
+    "file": "acacia-longifolia.webp",
+    "credit": "(c) zebedeugalinha, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/397943589"
+  },
+  "Pinus elliottii": {
+    "file": "pinus-elliottii.webp",
+    "credit": "no rights reserved, uploaded by Jean-Paul Boerekamps",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/photos/471031454"
+  },
+  "Melinis minutiflora": {
+    "file": "melinis-minutiflora.webp",
+    "credit": "(c) Martin Rady, some rights reserved (CC BY)",
+    "license": "cc-by",
+    "source": "https://www.inaturalist.org/observations/140227409"
+  },
+  "Hydrocotyle bonariensis": {
+    "file": "hydrocotyle-bonariensis.webp",
+    "credit": "no rights reserved",
+    "license": "cc0",
+    "source": "https://www.inaturalist.org/observations/19346092"
+  },
+  "Remirea maritima": {
+    "file": "remirea-maritima.webp",
+    "credit": "(c) Juan Carlos A. Fierro, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/108732827"
+  },
+  "Tursiops gephyreus": {
+    "file": "tursiops-gephyreus.webp",
+    "credit": "(c) Luciano Silveira, some rights reserved (CC BY-SA)",
+    "license": "cc-by-sa",
+    "source": "https://www.inaturalist.org/observations/286413117"
+  }
+}

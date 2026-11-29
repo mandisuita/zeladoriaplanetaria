@@ -1,0 +1,8 @@
+#ecosurf-videos{margin:1.5rem 0}
+#ecosurf-videos iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:.75rem;margin:.6rem 0}
+#ecosurf-videos [hidden]{display:none}
+#ecosurf-videos [data-video-titulo]{scroll-margin-top:7rem}
+.ecosurf-videos-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr));gap:.75rem;padding:0;margin:1rem 0;list-style:none}
+.ecosurf-videos-lista button{width:100%;min-height:44px;padding:.25rem;overflow:hidden}
+.ecosurf-videos-lista img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:.35rem;background:var(--bg)}
+.ecosurf-videos-lista span{display:block;padding:.35rem}
