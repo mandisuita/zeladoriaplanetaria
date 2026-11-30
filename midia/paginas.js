@@ -3,11 +3,11 @@ const areas = new Map([
   ['niveis', 'Níveis de ensino'], ['anos', 'Atividades por ano'], ['territorios', 'Territórios'],
   ['atividades', 'Banco de atividades'], ['ferramentas', 'Ferramentas'], ['lab', 'Laboratório'],
   ['ecosurf', 'ECOSURF'], ['avaliar', 'Avaliar o guia'], ['experiencias', 'Missões e simulações'],
-  ['referencias', 'Referências']
+  ['referencias', 'Referências'], ['escolas-azuis', 'Escolas Azuis']
 ]);
 const atalhos = {
   ferramentas: [['ef-c', 'Contador de campo'], ['ef-a', 'Análise da turma'], ['ef-f', 'Fichas e materiais'], ['ef-o', 'Avaliar atividade']],
-  lab: [['lb-rede', 'Plataformas de Ciência Cidadã'], ['missao', 'Missão'], ['simulador-chuva', 'Simulador de chuva'], ['ef-c', 'Contador de campo']],
+  lab: [['lb-rede', 'Plataformas de Ciência Cidadã'], ['escolas-azuis', 'Escolas Azuis'], ['missao', 'Missão'], ['simulador-chuva', 'Simulador de chuva'], ['ef-c', 'Contador de campo']],
   ecosurf: [['ecosurf-videos', 'Vídeos'], ['eco-painel', 'Observatório'], ['eco-geral', 'Base geral'], ['eco-mapa', 'Mapa de monitoramento'], ['eco-contador', 'Contador de resíduos'], ['eco-educativo', 'Laboratório educativo']],
   experiencias: [['missao', 'Missão Imbituba'], ['simulador-chuva', 'Simulador de chuva']],
   territorios: [['atlas-biomas', 'Atlas dos biomas'], ['cadernos-explorar', 'Cadernos de investigação'], ['guia-imbituba', 'Guia de Imbituba']]

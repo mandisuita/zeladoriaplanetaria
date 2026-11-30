@@ -1,0 +1,7 @@
+.laboratorio-filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;margin:1.25rem 0 .5rem}
+.laboratorio-filtros label{display:block;margin-bottom:.3rem;font-weight:700}
+.laboratorio-filtros :is(input,select){width:100%;min-height:44px;padding:.55rem .75rem;border:1px solid var(--line);border-radius:.55rem;background:var(--card);color:var(--ink);font:inherit}
+.laboratorio-diretorio [hidden]{display:none!important}
+.laboratorio-diretorio [data-lab-grupo]{margin:1.6rem 0 2rem}
+.laboratorio-diretorio [data-lab-grupo]>h3{margin:0 0 .7rem}
+.laboratorio-diretorio .lb-c h4{margin:.4rem 0}

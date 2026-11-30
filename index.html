@@ -500,27 +500,21 @@ const gruposBiodiversidade = {
 };
 const categoriasBiodiversidade = Object.values(gruposBiodiversidade).flat();
 </script>
-<style>
-:root:not([data-acesso="liberado"]) main.pagina-interna>.pagina-conteudo,
-:root:not([data-acesso="liberado"]) main .portal-section-open,
-:root:not([data-acesso="liberado"]) #busca-resultados{display:none!important}
-:root[data-acesso="liberado"] #acesso-conteudo{display:none!important}
-</style>
 </head>
 <body>
 <a class="skip" href="#fundamentos">Ir para o conteúdo</a>
 <header class="top"><div class="bar"><a class="logo" href="#topo"><span class="marca-zeladoria" aria-hidden="true"></span><strong>Maretório <span>Digital</span></strong></a>
 <nav id="nav" aria-label="Principal"><ul class="nav-main"><li><details><summary>O guia</summary><ul><li><a href="#historia">Nossa história</a></li><li><a href="#fundamentos">Fundamentos</a></li><li><a href="#ciclo">O ciclo</a></li><li><a href="#niveis">Níveis</a></li><li><a href="#referencias">Referências</a></li><li><a href="#escolas-azuis">Escolas Azuis</a></li><li><a href="#avaliar">Avaliar o guia</a></li></ul></details></li><li><details><summary>Atividades</summary><ul><li><a href="#anos">Atividades por ano</a></li><li><a href="#atividades">Banco de atividades</a></li><li><a href="#territorios">Explore os Territórios</a></li></ul></details></li><li><a href="#ferramentas">Ferramentas</a></li><li><a href="#lab">Laboratório</a></li><li><a href="#ecosurf">ECOSURF</a></li></ul></nav>
-<div class="a11y" role="group" aria-label="Acessibilidade"><button class="ib" id="fm" aria-label="Diminuir texto">A−</button><button class="ib" id="fp" aria-label="Aumentar texto">A+</button><button class="ib" id="ct" aria-label="Alto contraste" title="Alto contraste" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path fill="currentColor" stroke="none" d="M12 7a5 5 0 0 1 0 10Z"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button></div><button class="ib" id="tema" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="tema-sol" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="tema-lua" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 14a9 9 0 0 1-10.9-10.9A9 9 0 1 0 20.8 14Z"/></svg></button><button class="btn s prof-btn" type="button" id="profOpen">Entrar</button><button class="ib burger" id="bg" aria-label="Abrir menu" aria-expanded="false">Menu</button></div></header>
+<div class="a11y" role="group" aria-label="Acessibilidade"><button class="ib" id="fm" aria-label="Diminuir texto">A−</button><button class="ib" id="fp" aria-label="Aumentar texto">A+</button><button class="ib" id="ct" aria-label="Alto contraste" title="Alto contraste" aria-pressed="false"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5"/><path fill="currentColor" stroke="none" d="M12 7a5 5 0 0 1 0 10Z"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button></div><button class="ib" id="tema" aria-label="Ativar tema escuro" title="Ativar tema escuro"><svg class="tema-sol" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg><svg class="tema-lua" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 14a9 9 0 0 1-10.9-10.9A9 9 0 1 0 20.8 14Z"/></svg></button><button class="btn s prof-btn" type="button" id="profOpen">Professores</button><button class="ib burger" id="bg" aria-label="Abrir menu" aria-expanded="false">Menu</button></div></header>
 <div id="leitura" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
 
 <dialog id="profDialog" aria-labelledby="profTitle">
- <div class="mh"><h2 id="profTitle">Acesso ao Maretório</h2><button class="x" type="button" id="profClose" aria-label="Fechar">Fechar</button><small>A página inicial é aberta. Entre por e-mail e complete seu cadastro gratuito para acessar os conteúdos.</small></div>
+ <div class="mh"><h2 id="profTitle">Espaço do professor</h2><button class="x" type="button" id="profClose" aria-label="Fechar">Fechar</button><small>Cadastro gratuito e opcional. O guia permanece aberto a todos.</small></div>
  <div class="mb">
   <div id="profLoggedOut">
    <p>Informe seu e-mail para receber um link de acesso.</p>
    <form id="profLogin" class="prof-form">
-    <div><label for="profEmail">E-mail</label><input id="profEmail" type="email" autocomplete="email" maxlength="254" required placeholder="voce@exemplo.com"></div>
+    <div><label for="profEmail">E-mail</label><input id="profEmail" type="email" autocomplete="email" maxlength="254" required placeholder="professor@escola.com.br"></div>
     <div class="prof-actions"><button class="btn s ef-p" type="submit" id="profSend">Enviar link de acesso</button></div>
    </form>
   </div>
@@ -1565,57 +1559,8 @@ render();
  const el=id=>document.getElementById(id);
  const dialog=el("profDialog"),status=el("profStatus");
  const message=text=>{status.textContent=text};
- const acesso=document.documentElement;
  const client=window.supabase?.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
- const retornoKey="maretorio-acesso-retorno";
- const areaDireta=new URLSearchParams(location.search).has("pagina")||/^#(?!topo$|explorar$|access_token=|error=)/.test(location.hash);
- let destino=null;
- let revisao=0;
- function solicitar(texto){
-  if(!dialog.open)dialog.showModal();
-  message(client?texto:"O serviço de acesso está indisponível. Recarregue a página e tente novamente.");
- }
- function solicitarDestino(url){
-  destino=url;
-  solicitar("Entre para abrir este conteúdo do Maretório.");
- }
- document.addEventListener("click",e=>{
-  if(acesso.dataset.acesso==="liberado"||!e.isTrusted)return;
-  const link=e.target.closest("a[href]");
-  if(!link||!link.closest("main, #nav")||link.classList.contains("skip"))return;
-  const url=new window.URL(link.href);
-  if(url.origin===location.origin&&!url.searchParams.has("pagina")&&(!url.hash||["#topo","#explorar"].includes(url.hash)))return;
-  e.preventDefault();
-  e.stopImmediatePropagation();
-  solicitarDestino(url.origin===location.origin?url.href:null);
- },true);
- document.addEventListener("auxclick",e=>{
-  if(acesso.dataset.acesso==="liberado"||e.button!==1)return;
-  const link=e.target.closest("main a[href], #nav a[href]");
-  if(!link)return;
-  const url=new window.URL(link.href);
-  if(url.origin===location.origin&&!url.searchParams.has("pagina")&&(!url.hash||["#topo","#explorar"].includes(url.hash)))return;
-  e.preventDefault();
-  solicitarDestino(url.origin===location.origin?url.href:null);
- },true);
- document.addEventListener("submit",e=>{
-  if(acesso.dataset.acesso==="liberado"||!e.target.matches(".portal-busca"))return;
-  e.preventDefault();
-  e.stopImmediatePropagation();
-  solicitarDestino(null);
- },true);
- const aviso=document.createElement("section");
- aviso.id="acesso-conteudo";
- aviso.className="card";
- aviso.innerHTML='<h2>Entre para acessar este conteúdo</h2><p>Confirme seu e-mail e complete seu cadastro gratuito.</p><button type="button" class="btn">Entrar ou criar conta</button>';
- aviso.querySelector("button").onclick=()=>solicitar("Use seu e-mail para entrar no Maretório.");
- if(areaDireta)document.querySelector("main").before(aviso);
- if(!client){
-  el("profOpen").onclick=()=>solicitar("");
-  el("profClose").onclick=()=>dialog.close();
-  el("profSend").disabled=true;
-  return;
- }
+ if(!client){el("profOpen").disabled=true;return;}
  const authParams=new URLSearchParams(window.location.hash.slice(1));
  const authError=authParams.get("error_code");
  if(authError){
@@ -1630,48 +1575,21 @@ render();
  let hasProfile=false;
  function showProfileForm(show){el("profDashboard").hidden=show;el("profProfile").hidden=!show;}
  async function refresh(){
-  const atual=++revisao;
   const {data:{user},error}=await client.auth.getUser();
-  if(atual!==revisao)return;
   if(error && error.name!=="AuthSessionMissingError") console.warn("Falha ao verificar sessão",error.message);
   el("profLoggedOut").hidden=!!user;
   el("profLoggedIn").hidden=!user;
-  el("profOpen").textContent=user?"Minha conta":"Entrar";
-  if(!user){
-   hasProfile=false;
-   delete acesso.dataset.acesso;
-   if(areaDireta&&!dialog.open)solicitar("Entre para acessar esta página.");
-   return;
-  }
+  el("profOpen").textContent=user?"Minha conta":"Professores";
+  if(!user){hasProfile=false;return;}
   el("profIdentity").textContent="Conectado como: "+(user.email||"professor");
   const {data,error:profileError}=await client.from("professores").select("nome,escola").eq("id",user.id).maybeSingle();
-  if(atual!==revisao)return;
-  if(profileError){
-   delete acesso.dataset.acesso;
-   solicitar("Não foi possível carregar o cadastro. Tente entrar novamente.");
-   return;
-  }
+  if(profileError){message("Não foi possível carregar o cadastro: "+profileError.message);return;}
   el("profNome").value=data?.nome||"";
   el("profEscola").value=data?.escola||"";
   hasProfile=!!data?.nome?.trim();
   el("profWelcome").textContent="Bem-vindo(a), "+(data?.nome?.trim()||"professor")+"!";
   el("profSchool").textContent=data?.escola?"Instituição: "+data.escola:"Instituição não informada";
   showProfileForm(!hasProfile);
-  if(!hasProfile){
-   delete acesso.dataset.acesso;
-   solicitar("E-mail confirmado. Informe seu nome para concluir o cadastro.");
-   return;
-  }
-  acesso.dataset.acesso="liberado";
-  let pendente=destino;
-  try{
-   pendente=pendente||localStorage.getItem(retornoKey);
-   localStorage.removeItem(retornoKey);
-  }catch{}
-  destino=null;
-  if(!pendente)return;
-  const url=new window.URL(pendente,location.href);
-  if(url.origin===location.origin&&url.pathname===location.pathname&&url.href!==location.href)location.assign(url.href);
  }
  el("profEdit").addEventListener("click",()=>{showProfileForm(true);message("");el("profNome").focus()});
  el("profCancel").addEventListener("click",()=>{if(hasProfile){showProfileForm(false);message("")}else message("Preencha seu nome para concluir o cadastro.")});
@@ -1679,10 +1597,6 @@ render();
   e.preventDefault();const button=el("profSend");button.disabled=true;message("Solicitando link de acesso...");
   try{
    const email=el("profEmail").value.trim();
-   try{
-    if(destino||areaDireta)localStorage.setItem(retornoKey,destino||location.href);
-    else localStorage.removeItem(retornoKey);
-   }catch{}
    const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:window.location.origin+window.location.pathname,shouldCreateUser:true}});
    if(error)throw error;
    message("Se o envio for permitido, você receberá um e-mail com o link de acesso. Confira também o spam.");
@@ -1704,10 +1618,7 @@ render();
  });
  el("profLogout").addEventListener("click",async()=>{
   const {error}=await client.auth.signOut();if(error){message(error.message);return}
-  delete acesso.dataset.acesso;
-  destino=null;
-  try{localStorage.removeItem(retornoKey)}catch{}
-  location.assign(location.pathname);
+  await refresh();message("Você saiu da conta.");
  });
  client.auth.onAuthStateChange(()=>{setTimeout(()=>{refresh().catch(()=>message("Falha ao atualizar a sessão."))},0)});
  refresh().catch(()=>message("Não foi possível consultar a sessão."));
