@@ -3,13 +3,15 @@ const areas = new Map([
   ['niveis', 'Níveis de ensino'], ['anos', 'Atividades por ano'], ['territorios', 'Territórios'],
   ['atividades', 'Banco de atividades'], ['ferramentas', 'Ferramentas'], ['lab', 'Laboratório'],
   ['ecosurf', 'ECOSURF'], ['avaliar', 'Avaliar o guia'], ['experiencias', 'Missões e simulações'],
-  ['referencias', 'Referências'], ['escolas-azuis', 'Escolas Azuis']
+  ['referencias', 'Referências'], ['escolas-azuis', 'Escolas Azuis'],
+  ['imbituba', 'Imbituba'], ['mapa-mares-em-acao', 'Marés em Ação'],
+  ['monitoramento-territorial', 'Monitoramento Territorial'], ['cultura-oceanica', 'Cultura Oceânica']
 ]);
 const atalhos = {
   ferramentas: [['ef-c', 'Contador de campo'], ['ef-a', 'Análise da turma'], ['ef-f', 'Fichas e materiais'], ['ef-o', 'Avaliar atividade']],
   lab: [['lb-rede', 'Plataformas de Ciência Cidadã'], ['escolas-azuis', 'Escolas Azuis'], ['missao', 'Missão'], ['simulador-chuva', 'Simulador de chuva'], ['ef-c', 'Contador de campo']],
   ecosurf: [['ecosurf-videos', 'Vídeos'], ['eco-painel', 'Observatório'], ['eco-geral', 'Base geral'], ['eco-mapa', 'Mapa de monitoramento'], ['eco-contador', 'Contador de resíduos'], ['eco-educativo', 'Laboratório educativo']],
-  experiencias: [['missao', 'Missão Imbituba'], ['simulador-chuva', 'Simulador de chuva']],
+  experiencias: [['missao', 'Missão Imbituba'], ['simulador-chuva', 'Simulador de chuva'], ['mapa-mares-em-acao', 'Marés em Ação'], ['monitoramento-territorial', 'Monitoramento Territorial']],
   territorios: [['atlas-biomas', 'Atlas dos biomas'], ['cadernos-explorar', 'Cadernos de investigação'], ['guia-imbituba', 'Guia de Imbituba']]
 };
 const areaAtual = new URLSearchParams(location.search).get('pagina');
@@ -27,7 +29,9 @@ function areaDe(id) {
 }
 
 function urlDaPagina(area, id = area) {
-  const url = new URL(location.pathname, location.origin);
+  const url = new URL(location.href);
+  url.search = '';
+  url.hash = '';
   url.searchParams.set('pagina', area);
   if (id !== area) url.hash = id;
   return url.href;
@@ -43,7 +47,10 @@ function atualizarLink(link) {
   const id = link.getAttribute('href')?.slice(1);
   if (!id || link.matches('.skip')) return;
   if (id === 'topo' || id === 'explorar') {
-    link.href = id === 'topo' ? location.pathname : location.pathname + '#explorar';
+    const url = new URL(location.href);
+    url.search = '';
+    url.hash = id === 'explorar' ? 'explorar' : '';
+    link.href = url.href;
     return;
   }
   const area = areaDe(id);
@@ -80,10 +87,14 @@ if (areas.has(areaAtual)) {
   secao.classList.add('pagina-conteudo');
   const nav = criarMenu('Espaços do Maretório', [
     ['anos', 'Por ano'], ['territorios', 'Territórios'], ['ferramentas', 'Ferramentas'],
-    ['lab', 'Laboratório'], ['ecosurf', 'ECOSURF'], ['experiencias', 'Missões e simulações']
+    ['lab', 'Laboratório'], ['ecosurf', 'ECOSURF'], ['experiencias', 'Missões e simulações'],
+    ['mapa-mares-em-acao', 'Marés em Ação'], ['monitoramento-territorial', 'Monitoramento Territorial'], ['cultura-oceanica', 'Cultura Oceânica']
   ]);
   const inicio = document.createElement('a');
-  inicio.href = location.pathname;
+  const urlInicial = new URL(location.href);
+  urlInicial.search = '';
+  urlInicial.hash = '';
+  inicio.href = urlInicial.href;
   inicio.textContent = 'Início';
   nav.prepend(inicio);
   nav.classList.add('pagina-navegacao');
