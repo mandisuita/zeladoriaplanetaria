@@ -1,10 +1,10 @@
 .hw.territorio-capa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-top:clamp(1.5rem,4vw,3.8rem);padding-bottom:clamp(2.2rem,5vw,5rem)}
-.logo .marca-zeladoria{display:block;flex:0 0 auto;width:2.15rem;height:2.15rem;background:var(--acc);mask:url("./zeladoria-192.png") center/contain no-repeat;-webkit-mask:url("./zeladoria-192.png") center/contain no-repeat}
+.bar .logo img.marca-zeladoria{display:block;flex:0 0 auto;width:2.15rem;height:2.15rem;box-sizing:border-box;object-fit:contain;padding:.15rem;border-radius:50%;background:#f5f7ef}
 .logo strong{font:inherit}
 #tema .tema-sol,:root[data-t="escuro"] #tema .tema-lua{display:none}
 :root[data-t="escuro"] #tema .tema-sol{display:block}
 #ct[aria-pressed="true"]{background:var(--acc);color:var(--card)}
-@media(max-width:30rem){.logo .marca-zeladoria{width:1.6rem;height:1.6rem}.bar .logo{gap:.3rem}}
+@media(max-width:30rem){.bar .logo img.marca-zeladoria{width:1.6rem;height:1.6rem}.bar .logo{gap:.3rem}}
 .terra-capa{margin:0;min-width:0;background:#030f1d;border:1px solid #6aa9d544;border-radius:1.25rem;overflow:hidden}
 .terra-capa video{display:block;width:100%;height:auto;aspect-ratio:5/4}
 .terra-capa figcaption{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.5rem .85rem .75rem;color:#dce9ed;font-size:.875rem}

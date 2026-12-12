@@ -12,7 +12,7 @@ const atalhos = {
   lab: [['lb-rede', 'Plataformas de Ciência Cidadã'], ['escolas-azuis', 'Escolas Azuis'], ['missao', 'Missão'], ['simulador-chuva', 'Simulador de chuva'], ['ef-c', 'Contador de campo']],
   ecosurf: [['ecosurf-videos', 'Vídeos'], ['eco-painel', 'Observatório'], ['eco-geral', 'Base geral'], ['eco-mapa', 'Mapa de monitoramento'], ['eco-contador', 'Contador de resíduos'], ['eco-educativo', 'Laboratório educativo']],
   experiencias: [['missao', 'Missão Imbituba'], ['simulador-chuva', 'Simulador de chuva'], ['mapa-mares-em-acao', 'Marés em Ação'], ['monitoramento-territorial', 'Monitoramento Territorial']],
-  territorios: [['atlas-biomas', 'Atlas dos biomas'], ['cadernos-explorar', 'Cadernos de investigação'], ['guia-imbituba', 'Guia de Imbituba']]
+  territorios: [['atlas-biomas', 'Atlas dos biomas'], ['atlas-guia', 'Fauna e flora'], ['cadernos-explorar', 'Cadernos de investigação'], ['guia-imbituba', 'Guia de Imbituba']]
 };
 const areaAtual = new URLSearchParams(location.search).get('pagina');
 const destino = location.hash.slice(1);
@@ -45,7 +45,7 @@ function configurarLink(link, area, id) {
 
 function atualizarLink(link) {
   const id = link.getAttribute('href')?.slice(1);
-  if (!id || link.matches('.skip')) return;
+  if (!id || link.matches('.skip') || (id === 'atlas-guia' && areaAtual === 'territorios')) return;
   if (id === 'topo' || id === 'explorar') {
     const url = new URL(location.href);
     url.search = '';
@@ -105,7 +105,8 @@ if (areas.has(areaAtual)) {
     const seletor = areaAtual === 'ferramentas' ? 'data-ef' : 'data-eco-tab';
     document.querySelector('[' + seletor + '="' + aba[1] + '"]')?.click();
   }
-  if (destino) requestAnimationFrame(() => document.getElementById(destino)?.scrollIntoView());
+  const alvo = /^territorio-[a-z]+$/.test(destino) ? 'atlas-guia' : destino;
+  if (alvo) requestAnimationFrame(() => document.getElementById(alvo)?.scrollIntoView());
 }
 
 const observer = new MutationObserver(mudancas => {
